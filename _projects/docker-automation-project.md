@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: project
 title: "Docker Automation Tool"
 category: "Personal"
 order: 190

@@ -1,0 +1,157 @@
+<!-- ======================================================
+     HERO SECTION
+     ====================================================== -->
+
+<section
+  class="hero background-effects"
+  id="overview"
+  aria-labelledby="hero-title">
+
+  <!-- Ambient Background -->
+
+  <div class="background-layer" aria-hidden="true">
+
+    <div class="ambient-glow ambient-glow-cyan"></div>
+
+    <div class="ambient-glow ambient-glow-violet"></div>
+
+  </div>
+
+  <div class="container hero-container">
+
+    <!-- ==================================================
+         LEFT COLUMN — PROFESSIONAL INTRODUCTION
+         ================================================== -->
+
+    <div class="hero-content">
+
+      <!-- Current Professional Role -->
+
+      <div class="hero-role animate-slide-up delay-100">
+
+        <span
+          class="hero-role-indicator status-pulse"
+          aria-hidden="true">
+        </span>
+
+        <span>
+          Platform Ops Engineer at Revoleap
+        </span>
+
+      </div>
+
+      <!-- Main Heading -->
+
+      <h1
+        class="hero-title animate-slide-up delay-200"
+        id="hero-title">
+
+        <span class="hero-name">
+          Abhay Kumar
+        </span>
+
+        <span class="hero-name-line">
+          <span class="hero-surname text-gradient">
+            Saini</span><span
+            class="terminal-cursor"
+            aria-hidden="true"></span>
+        </span>
+
+      </h1>
+
+      <!-- Professional Introduction -->
+
+      <p class="hero-description animate-slide-up delay-300">
+        I support production systems on GCP and build
+        automated infrastructure on AWS.
+      </p>
+
+      <!-- Call To Action Buttons -->
+
+      <div class="hero-actions animate-slide-up delay-400">
+
+        <!-- View Projects -->
+
+        <a
+          href="{{ '/projects/' | relative_url }}"
+          class="btn btn-primary hero-btn">
+
+          View Projects
+
+          <svg
+            width="20"
+            height="20"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true">
+
+            <path d="M7 17L17 7"/>
+            <path d="M7 7H17V17"/>
+
+          </svg>
+
+        </a>
+
+        <!-- Experience -->
+
+        <a
+          href="#experience"
+          class="btn btn-secondary hero-btn">
+
+          Experience
+
+          <svg
+            width="20"
+            height="20"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true">
+
+            <path d="M12 5V19"/>
+            <path d="M5 12L12 19L19 12"/>
+
+          </svg>
+
+        </a>
+
+      </div>
+
+    </div>
+
+    <!-- ==================================================
+         RIGHT COLUMN — INFRASTRUCTURE VISUAL
+         ================================================== -->
+
+    <div
+      class="hero-visual animate-scale-in delay-500"
+      aria-hidden="true">
+
+      <!-- Technical Dot Grid -->
+
+      <div class="hero-grid bg-dot-grid"></div>
+
+      <!-- Infrastructure Lighting -->
+
+      <div class="hero-visual-glow"></div>
+
+      <!-- Animated Infrastructure Illustration -->
+
+      <div class="infrastructure-wrapper">
+
+        {% include infrastructure.svg %}
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>

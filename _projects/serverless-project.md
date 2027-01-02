@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: project
 title: "AWS Cloud Intern (Navodita InfoTech)"
 category: "Internship"
 order: 130

@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: project
 title: "Automated HAProxy with Ansible Dynamic Inventory"
 category: "Personal"
 order: 100

@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: project
 title: "Automated CI/CD Pipeline with Jenkins & Kubernetes"
 category: "Personal"
 order: 140

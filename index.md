@@ -1,10 +1,15 @@
-# Abhay Kumar Saini
+---
+layout: default
+title: Abhay Kumar Saini
+---
 
-DevOps Engineer | Cloud Enthusiast | Automation Specialist
+{% include hero.html %}
+
+{% include tech-strip.html %}
+
+<div class="container section markdown-content" markdown="1">
 
 [LinkedIn](https://linkedin.com/in/abhay-kumar-saini-571891264) • [GitHub](https://github.com/githubabhay2003) • <abhaykumarsaini484@gmail.com>
-
----
 
 ### About Me
 
@@ -17,7 +22,7 @@ I am a DevOps Engineer with hands-on experience in deploying and automating infr
 * **Cloud Computing:** AWS (EC2, IAM, S3, Lambda, CloudFront)
 * **Containers & Orchestration:** Docker, Kubernetes
 * **CI/CD Tools:** Jenkins, Git, GitHub
-* **Configuration Management:** Ansible (RHCE v9)
+* **Configuration Management:** Ansible
 * **Infrastructure as Code (IaC):** Terraform
 * **Scripting & Automation:** Python, Bash
 
@@ -78,3 +83,5 @@ I regularly write about my projects and learnings in cloud computing, DevOps, an
 *I have earned certifications across Cloud, DevOps, Cybersecurity, and Core Programming. You can view all of my verifiable credentials on the certifications page.*
 
 * **[View All Certifications](./certifications.md)**
+
+</div>

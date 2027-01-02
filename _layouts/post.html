@@ -1,0 +1,83 @@
+---
+layout: default
+---
+
+<article class="blog-post">
+
+  <div class="container">
+
+    <!-- Back Navigation -->
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="{{ '/blog/' | relative_url }}">
+        ← Back to Blog
+      </a>
+    </nav>
+
+    <!-- Article Header -->
+    <header class="post-header">
+
+      <span class="section-label">
+        Technical Article
+      </span>
+
+      <h1 class="post-title">
+        {{ page.title | escape }}
+      </h1>
+
+      <div class="post-meta">
+
+        {% if page.date %}
+          <time datetime="{{ page.date | date_to_xmlschema }}">
+            {{ page.date | date: "%B %d, %Y" }}
+          </time>
+        {% endif %}
+
+        <span class="post-author">
+          {{ site.author | escape }}
+        </span>
+
+      </div>
+
+      <!-- Article Tags -->
+      {% if page.tags %}
+        <div class="tag-list">
+          {% for tag in page.tags %}
+            <span class="tech-tag">
+              {{ tag | escape }}
+            </span>
+          {% endfor %}
+        </div>
+      {% endif %}
+
+    </header>
+
+    <!-- Article Summary -->
+    {% if page.summary %}
+      <div class="post-summary">
+        <p>{{ page.summary | escape }}</p>
+      </div>
+    {% endif %}
+
+    <!-- Article Content -->
+    <div class="markdown-content">
+      {{ content }}
+    </div>
+
+    <!-- Medium Article -->
+    {% if page.medium_link %}
+      {% unless content contains page.medium_link %}
+        <div class="post-actions">
+          <a
+            href="{{ page.medium_link | escape }}"
+            class="btn btn-primary"
+            target="_blank"
+            rel="noopener noreferrer">
+            Read on Medium ↗
+          </a>
+        </div>
+      {% endunless %}
+    {% endif %}
+
+  </div>
+
+</article>

@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: project
 title: "End-to-End Multi-Tier WordPress Deployment on AWS"
 category: "Personal"
 order: 98

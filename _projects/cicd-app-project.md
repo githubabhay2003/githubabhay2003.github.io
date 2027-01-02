@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: project
 title: "CI/CD Pipeline for Python on AWS EKS"
 category: "Personal"
 order: 160

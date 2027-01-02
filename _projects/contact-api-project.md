@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: project
 title: "Contact Identification API with CI/CD on AWS"
 category: "Personal"
 order: 170

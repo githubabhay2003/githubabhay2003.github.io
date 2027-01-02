@@ -1,5 +1,72 @@
-theme: jekyll-theme-minimal
-title: Abhay Kumar Saini's Portfolio
+# ==========================================
+# Site Information
+# ==========================================
+
+title: "Abhay Kumar Saini"
+description: "Platform Ops Engineer at Revoleap specializing in cloud infrastructure, DevOps, automation and observability."
+author: "Abhay Kumar Saini"
+
+url: "https://githubabhay2003.github.io"
+baseurl: ""
+
+# ==========================================
+# Social Profiles
+# ==========================================
+
+github_username: "githubabhay2003"
+linkedin_username: "abhay-kumar-saini-571891264"
+email: "abhaykumarsaini484@gmail.com"
+
+# ==========================================
+# Build Configuration
+# ==========================================
+
+markdown: kramdown
+highlighter: rouge
+encoding: utf-8
+timezone: Asia/Kolkata
+
+# ==========================================
+# Project Collection
+# ==========================================
+
 collections:
   projects:
     output: true
+
+# ==========================================
+# Default Layouts
+# ==========================================
+
+defaults:
+  - scope:
+      path: ""
+      type: "pages"
+    values:
+      layout: "default"
+
+  - scope:
+      path: ""
+      type: "projects"
+    values:
+      layout: "project"
+
+  - scope:
+      path: ""
+      type: "posts"
+    values:
+      layout: "post"
+
+# ==========================================
+# Files Excluded From Website Build
+# ==========================================
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - backup
+  - scripts
+  - tests
+  - prompts

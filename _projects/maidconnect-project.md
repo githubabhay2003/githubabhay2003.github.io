@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: project
 title: "MaidConnect Startup (LinuxWorld Informatics Pvt. Ltd.)"
 category: "Internship"
 order: 150

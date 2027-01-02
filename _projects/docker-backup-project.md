@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: project
 title: "Docker Volume Backup System"
 category: "Personal"
 order: 180

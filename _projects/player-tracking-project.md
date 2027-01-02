@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: project
 title: "AI Player Tracking with YOLOv8 & DeepSORT"
 category: "Personal"
 order: 220

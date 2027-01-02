@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: project
 title: "End-to-End CI/CD Pipeline with Jenkins & Docker"
 category: "Personal"
 order: 150

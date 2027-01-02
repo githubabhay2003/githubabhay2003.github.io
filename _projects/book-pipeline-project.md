@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: project
 title: "Automated Book Publication Workflow"
 category: "Personal"
 order: 210

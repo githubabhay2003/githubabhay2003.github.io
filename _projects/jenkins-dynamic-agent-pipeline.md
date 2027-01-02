@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: project
 title: "CI/CD Pipeline with Dynamic Jenkins Agents & Testing"
 category: "Personal"
 order: 130

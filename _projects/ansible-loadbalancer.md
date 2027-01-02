@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: project
 title: "Ansible Dynamic Load Balancer on AWS"
 category: "Personal"
 order: 110

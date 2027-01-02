@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: project
 title: "AI / ML + DevOps Engineer Intern (LinuxWorld Informatics Pvt. Ltd.)"
 category: "Internship"
 order: 140

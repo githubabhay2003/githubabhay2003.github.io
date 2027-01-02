@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: project
 title: "Cloud Technology Intern (Nullclass Edtech Pvt. Ltd.)"
 category: "Internship"
 order: 100

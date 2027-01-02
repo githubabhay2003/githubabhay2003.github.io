@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: project
 title: "Java CI/CD Pipeline with Jenkins & Maven"
 category: "Personal"
 order: 120

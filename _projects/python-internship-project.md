@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: project
 title: "Python Development Intern (Cognifyz Technologies)"
 category: "Internship"
 order: 120

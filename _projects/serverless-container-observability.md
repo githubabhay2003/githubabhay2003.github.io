@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: project
 title: "Serverless Container Observability on AWS"
 category: "Personal"
 order: 94

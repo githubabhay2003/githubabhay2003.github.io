@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: project
 title: "AWS CI/CD Infrastructure Observability Project"
 category: "Personal"
 order: 95

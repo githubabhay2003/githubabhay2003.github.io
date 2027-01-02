@@ -1,0 +1,245 @@
+/* ==========================================================
+   ABHAY KUMAR SAINI — DEVOPS PORTFOLIO
+   Global Design System
+   ========================================================== */
+
+:root {
+
+  /* ------------------------------
+     Brand Colors
+  ------------------------------ */
+
+  --cyan: #22d3ee;
+  --cyan-bright: #00f5ff;
+  --violet: #8b5cf6;
+  --purple: #a855f7;
+  --mint: #34d399;
+  --blue: #3b82f6;
+
+  /* ------------------------------
+     Typography
+  ------------------------------ */
+
+  --font-heading: 'Space Grotesk', sans-serif;
+  --font-body: 'Inter', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.25rem;
+  --text-2xl: 1.5rem;
+  --text-3xl: 1.875rem;
+  --text-4xl: 2.25rem;
+  --text-5xl: 3rem;
+  --text-6xl: 3.75rem;
+
+  --font-regular: 400;
+  --font-medium: 500;
+  --font-semibold: 600;
+  --font-bold: 700;
+
+  /* ------------------------------
+     Spacing
+  ------------------------------ */
+
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --space-20: 5rem;
+  --space-24: 6rem;
+  --space-32: 8rem;
+
+  /* ------------------------------
+     Layout
+  ------------------------------ */
+
+  --container-width: 1280px;
+  --content-width: 860px;
+  --navbar-height: 76px;
+  --section-padding: clamp(4rem, 8vw, 8rem);
+  --container-padding: clamp(1.25rem, 5vw, 4rem);
+
+  /* ------------------------------
+     Border Radius
+  ------------------------------ */
+
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius-full: 9999px;
+
+  /* ------------------------------
+     Transitions
+  ------------------------------ */
+
+  --transition-fast: 150ms ease;
+  --transition-normal: 300ms ease;
+  --transition-slow: 500ms ease;
+
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+
+  /* ------------------------------
+     Layer Management
+  ------------------------------ */
+
+  --z-background: -1;
+  --z-default: 1;
+  --z-dropdown: 100;
+  --z-navbar: 1000;
+  --z-modal: 2000;
+
+  /* ------------------------------
+     Brand Gradients
+  ------------------------------ */
+
+  --gradient-primary: linear-gradient(
+    135deg,
+    #22d3ee 0%,
+    #3b82f6 50%,
+    #8b5cf6 100%
+  );
+
+  --gradient-text: linear-gradient(
+    90deg,
+    #00f5ff 0%,
+    #38bdf8 35%,
+    #a78bfa 70%,
+    #c084fc 100%
+  );
+
+  --gradient-border: linear-gradient(
+    135deg,
+    #22d3ee,
+    #8b5cf6
+  );
+}
+
+/* ==========================================================
+   DARK THEME — DEFAULT
+   ========================================================== */
+
+:root,
+[data-theme="dark"] {
+
+  color-scheme: dark;
+
+  --bg-primary: #050816;
+  --bg-secondary: #0b1120;
+  --bg-tertiary: #111c30;
+
+  --bg-card: #0d1526;
+  --bg-card-hover: #111e35;
+
+  --bg-navbar: rgba(5, 8, 22, 0.85);
+  --bg-terminal: #070d19;
+  --bg-glass: rgba(17, 28, 48, 0.55);
+
+  --text-primary: #f8fafc;
+  --text-secondary: #cbd5e1;
+  --text-muted: #94a3b8;
+  --text-inverse: #050816;
+
+  --accent-primary: #22d3ee;
+  --accent-secondary: #a78bfa;
+  --accent-success: #34d399;
+
+  --border-primary: rgba(148, 163, 184, 0.20);
+  --border-secondary: rgba(148, 163, 184, 0.10);
+  --border-accent: rgba(34, 211, 238, 0.45);
+
+  --grid-color: rgba(148, 163, 184, 0.07);
+
+  --shadow-sm: 0 4px 12px rgba(0, 0, 0, 0.15);
+  --shadow-md: 0 8px 30px rgba(0, 0, 0, 0.25);
+  --shadow-lg: 0 20px 60px rgba(0, 0, 0, 0.35);
+
+  --glow-cyan: 0 0 30px rgba(34, 211, 238, 0.18);
+  --glow-violet: 0 0 30px rgba(139, 92, 246, 0.20);
+
+  --gradient-card: linear-gradient(
+    145deg,
+    rgba(17, 28, 48, 0.80),
+    rgba(11, 17, 32, 0.50)
+  );
+
+  --selection-bg: rgba(34, 211, 238, 0.25);
+}
+
+/* ==========================================================
+   LIGHT THEME
+   ========================================================== */
+
+[data-theme="light"] {
+
+  color-scheme: light;
+
+  --bg-primary: #f8fafc;
+  --bg-secondary: #f1f5f9;
+  --bg-tertiary: #e2e8f0;
+
+  --bg-card: #ffffff;
+  --bg-card-hover: #f0f9ff;
+
+  --bg-navbar: rgba(248, 250, 252, 0.90);
+  --bg-terminal: #0f172a;
+  --bg-glass: rgba(255, 255, 255, 0.75);
+
+  --text-primary: #0f172a;
+  --text-secondary: #334155;
+  --text-muted: #475569;
+  --text-inverse: #ffffff;
+
+  --accent-primary: #0e7490;
+  --accent-secondary: #7c3aed;
+  --accent-success: #047857;
+
+  --border-primary: rgba(15, 23, 42, 0.15);
+  --border-secondary: rgba(15, 23, 42, 0.08);
+  --border-accent: rgba(14, 116, 144, 0.40);
+
+  --grid-color: rgba(15, 23, 42, 0.06);
+
+  --shadow-sm: 0 4px 12px rgba(15, 23, 42, 0.05);
+  --shadow-md: 0 8px 30px rgba(15, 23, 42, 0.08);
+  --shadow-lg: 0 20px 60px rgba(15, 23, 42, 0.12);
+
+  --glow-cyan: 0 0 30px rgba(14, 116, 144, 0.10);
+  --glow-violet: 0 0 30px rgba(124, 58, 237, 0.10);
+
+  --gradient-text: linear-gradient(
+    90deg,
+    #0e7490 0%,
+    #1d4ed8 50%,
+    #7c3aed 100%
+  );
+
+  --gradient-card: linear-gradient(
+    145deg,
+    #ffffff,
+    #f8fafc
+  );
+
+  --selection-bg: rgba(14, 116, 144, 0.18);
+}
+
+/* ==========================================================
+   ACCESSIBILITY — REDUCED MOTION
+   ========================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --transition-fast: 0ms;
+    --transition-normal: 0ms;
+    --transition-slow: 0ms;
+  }
+}

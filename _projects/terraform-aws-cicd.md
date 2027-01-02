@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: project
 title: "Secure & Cost-Aware AWS CI/CD Pipeline"
 category: "Personal"
 order: 97

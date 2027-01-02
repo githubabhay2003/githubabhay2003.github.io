@@ -1,0 +1,1838 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  xmlns:xlink="http://www.w3.org/1999/xlink"
+  viewBox="0 0 660 530"
+  class="infrastructure-svg"
+  aria-hidden="true"
+  focusable="false">
+
+  <defs>
+
+<!-- GLASS MATERIAL ENHANCEMENTS -->
+
+<linearGradient
+  id="infra-glass-sheen"
+  x1="0%"
+  y1="20%"
+  x2="100%"
+  y2="80%">
+
+  <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+  <stop offset="22%" stop-color="#ffffff" stop-opacity="0.04"/>
+  <stop offset="35%" stop-color="#ffffff" stop-opacity="0.15"/>
+  <stop offset="48%" stop-color="#ffffff" stop-opacity="0.03"/>
+  <stop offset="65%" stop-color="#ffffff" stop-opacity="0"/>
+  <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+
+</linearGradient>
+
+<linearGradient
+  id="infra-bevel-cyan"
+  x1="0%"
+  y1="0%"
+  x2="100%"
+  y2="100%">
+
+  <stop offset="0%" stop-color="#a5f3fc"/>
+  <stop offset="45%" stop-color="#00e5ff"/>
+  <stop offset="100%" stop-color="#2563eb"/>
+
+</linearGradient>
+
+<linearGradient
+  id="infra-bevel-violet"
+  x1="0%"
+  y1="100%"
+  x2="100%"
+  y2="0%">
+
+  <stop offset="0%" stop-color="#60a5fa"/>
+  <stop offset="50%" stop-color="#a78bfa"/>
+  <stop offset="100%" stop-color="#e879f9"/>
+
+</linearGradient>
+
+<filter
+  id="infra-layer-depth"
+  x="-25%"
+  y="-50%"
+  width="150%"
+  height="220%"
+  color-interpolation-filters="sRGB">
+
+  <feGaussianBlur stdDeviation="7"/>
+
+</filter>
+
+<filter
+  id="infra-premium-glow"
+  x="-30%"
+  y="-50%"
+  width="160%"
+  height="200%"
+  color-interpolation-filters="sRGB">
+
+  <feGaussianBlur
+    stdDeviation="4"
+    result="outerGlow"/>
+
+  <feGaussianBlur
+    stdDeviation="1.5"
+    result="innerGlow"/>
+
+  <feMerge>
+
+    <feMergeNode in="outerGlow"/>
+    <feMergeNode in="innerGlow"/>
+    <feMergeNode in="SourceGraphic"/>
+
+  </feMerge>
+
+</filter>
+
+
+
+    <!-- ==================================================
+         TOP GLASS SURFACE
+         ================================================== -->
+
+    <linearGradient
+  id="infra-top-glass"
+  x1="0%"
+  y1="15%"
+  x2="100%"
+  y2="85%">
+
+  <stop offset="0%" stop-color="#08758c"/>
+  <stop offset="15%" stop-color="#10445e"/>
+  <stop offset="35%" stop-color="#102c49"/>
+  <stop offset="55%" stop-color="#141c42"/>
+  <stop offset="75%" stop-color="#302261"/>
+  <stop offset="90%" stop-color="#512485"/>
+  <stop offset="100%" stop-color="#7134a5"/>
+
+</linearGradient>
+
+
+    <!-- Left Server Face -->
+
+    <linearGradient
+  id="infra-left-face"
+  x1="0%"
+  y1="0%"
+  x2="100%"
+  y2="80%">
+
+  <stop offset="0%" stop-color="#0c819a"/>
+  <stop offset="8%" stop-color="#07566e"/>
+  <stop offset="24%" stop-color="#08334b"/>
+  <stop offset="48%" stop-color="#061d35"/>
+  <stop offset="75%" stop-color="#07162e"/>
+  <stop offset="95%" stop-color="#103559"/>
+  <stop offset="100%" stop-color="#155579"/>
+
+</linearGradient>
+
+
+    <!-- Right Server Face -->
+
+    <linearGradient
+  id="infra-right-face"
+  x1="0%"
+  y1="100%"
+  x2="100%"
+  y2="0%">
+
+  <stop offset="0%" stop-color="#213764"/>
+  <stop offset="15%" stop-color="#1a2655"/>
+  <stop offset="40%" stop-color="#211848"/>
+  <stop offset="65%" stop-color="#311965"/>
+  <stop offset="85%" stop-color="#54258d"/>
+  <stop offset="100%" stop-color="#8b38ba"/>
+
+</linearGradient>
+
+
+    <!-- Illuminated Edges -->
+
+    <linearGradient
+      id="infra-edge-gradient"
+      x1="0%"
+      y1="0%"
+      x2="100%"
+      y2="0%">
+
+      <stop offset="0%" stop-color="#00f5ff"/>
+      <stop offset="30%" stop-color="#22d3ee"/>
+      <stop offset="55%" stop-color="#60a5fa"/>
+      <stop offset="80%" stop-color="#a78bfa"/>
+      <stop offset="100%" stop-color="#d946ef"/>
+
+    </linearGradient>
+
+    <!-- Reflective Surface -->
+
+    <linearGradient
+  id="infra-reflection"
+  x1="12%"
+  y1="0%"
+  x2="82%"
+  y2="100%">
+
+  <stop offset="0%" stop-color="#ffffff" stop-opacity="0.32"/>
+  <stop offset="20%" stop-color="#c8f8ff" stop-opacity="0.12"/>
+  <stop offset="40%" stop-color="#ffffff" stop-opacity="0.025"/>
+  <stop offset="65%" stop-color="#ffffff" stop-opacity="0"/>
+  <stop offset="85%" stop-color="#c084fc" stop-opacity="0.12"/>
+  <stop offset="100%" stop-color="#e9d5ff" stop-opacity="0.20"/>
+
+</linearGradient>
+
+
+    <!-- Cyan Surface Lighting -->
+
+    <radialGradient id="infra-cyan-light">
+
+      <stop offset="0%" stop-color="#00f5ff" stop-opacity="0.35"/>
+      <stop offset="65%" stop-color="#22d3ee" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0"/>
+
+    </radialGradient>
+
+    <!-- Violet Surface Lighting -->
+
+    <radialGradient id="infra-violet-light">
+
+      <stop offset="0%" stop-color="#c084fc" stop-opacity="0.35"/>
+      <stop offset="65%" stop-color="#8b5cf6" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0"/>
+
+    </radialGradient>
+
+    <!-- ==================================================
+         GLOW FILTERS
+         ================================================== -->
+
+    <filter
+      id="infra-edge-glow"
+      x="-30%"
+      y="-40%"
+      width="160%"
+      height="180%"
+      color-interpolation-filters="sRGB">
+
+      <feGaussianBlur
+        stdDeviation="3"
+        result="blur"/>
+
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+
+    </filter>
+
+    <filter
+      id="infra-led-glow"
+      x="-200%"
+      y="-200%"
+      width="500%"
+      height="500%"
+      color-interpolation-filters="sRGB">
+
+      <feGaussianBlur
+        stdDeviation="2.5"
+        result="blur"/>
+
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+
+    </filter>
+
+    <filter
+      id="infra-shadow"
+      x="-50%"
+      y="-80%"
+      width="200%"
+      height="260%">
+
+      <feGaussianBlur stdDeviation="16"/>
+
+    </filter>
+
+    <!-- ==================================================
+         REUSABLE SERVER LAYER
+         ================================================== -->
+
+    <g id="infra-server-unit">
+
+<!-- Inter-layer Depth Shadow -->
+
+<path
+  d="
+    M 48 151
+    L 225 233
+    L 402 151
+    L 402 170
+    L 225 257
+    L 48 170
+    Z
+  "
+  fill="#020617"
+  opacity="0.75"
+  filter="url(#infra-layer-depth)"/>
+
+
+
+      <!-- Left Face -->
+
+      <path
+        d="
+          M 35 118
+          L 225 205
+          L 225 242
+          Q 219 242 212 239
+          L 45 162
+          Q 35 157 35 148
+          Z
+        "
+        fill="url(#infra-left-face)"
+        stroke="#0891b2"
+        stroke-width="1.2"/>
+
+      <!-- Right Face -->
+
+      <path
+        d="
+          M 225 205
+          L 415 118
+          L 415 148
+          Q 415 157 405 162
+          L 238 239
+          Q 231 242 225 242
+          Z
+        "
+        fill="url(#infra-right-face)"
+        stroke="#a855f7"
+        stroke-width="1.2"/>
+
+      <!-- Left Lower Edge -->
+
+      <path
+        d="
+          M 35 139
+          L 35 148
+          Q 35 157 45 162
+          L 212 239
+          Q 219 242 225 242
+        "
+        fill="none"
+        stroke="#00e5ff"
+        stroke-width="1.8"
+        stroke-linecap="round"
+        filter="url(#infra-edge-glow)"/>
+
+      <!-- Right Lower Edge -->
+
+      <path
+        d="
+          M 225 242
+          Q 231 242 238 239
+          L 405 162
+          Q 415 157 415 148
+          L 415 139
+        "
+        fill="none"
+        stroke="#c084fc"
+        stroke-width="1.8"
+        stroke-linecap="round"
+        filter="url(#infra-edge-glow)"/>
+
+      <!-- Front Vertical Edge -->
+
+      <path
+        d="M 225 205 L 225 241"
+        fill="none"
+        stroke="#60a5fa"
+        stroke-width="2"
+        opacity="0.95"/>
+
+      <!-- Top Glass Surface -->
+
+      <path
+        d="
+          M 45 108
+          L 211 32
+          Q 225 26 239 32
+          L 405 108
+          Q 425 118 405 128
+          L 239 204
+          Q 225 210 211 204
+          L 45 128
+          Q 25 118 45 108
+          Z
+        "
+        fill="url(#infra-top-glass)"
+        stroke="url(#infra-edge-gradient)"
+        stroke-width="2.2"/>
+
+      <!-- Inner Glass Surface -->
+
+      <path
+        d="
+          M 53 112
+          L 214 39
+          Q 225 34 236 39
+          L 397 112
+          Q 410 118 397 124
+          L 236 197
+          Q 225 202 214 197
+          L 53 124
+          Q 40 118 53 112
+          Z
+        "
+        fill="url(#infra-reflection)"
+        stroke="url(#infra-edge-gradient)"
+        stroke-width="0.9"
+        opacity="0.8"/>
+
+      
+<!-- Diagonal Glass Reflection -->
+
+<path
+  d="
+    M 53 112
+    L 214 39
+    Q 225 34 236 39
+    L 397 112
+    Q 410 118 397 124
+    L 236 197
+    Q 225 202 214 197
+    L 53 124
+    Q 40 118 53 112
+    Z
+  "
+  fill="url(#infra-glass-sheen)"
+  opacity="0.95"/>
+
+<!-- Upper Cyan Reflection -->
+
+<path
+  d="
+    M 57 107
+    L 213 36
+    Q 225 31 237 36
+    L 293 62
+  "
+  fill="none"
+  stroke="#cffafe"
+  stroke-width="1.4"
+  stroke-linecap="round"
+  opacity="0.65"/>
+
+<!-- Upper Violet Reflection -->
+
+<path
+  d="
+    M 301 66
+    L 398 111
+  "
+  fill="none"
+  stroke="#e9d5ff"
+  stroke-width="1.2"
+  stroke-linecap="round"
+  opacity="0.55"/>
+
+
+<!-- Cyan Internal Glow -->
+
+      <ellipse
+        cx="135"
+        cy="110"
+        rx="90"
+        ry="44"
+        fill="url(#infra-cyan-light)"/>
+
+      <!-- Violet Internal Glow -->
+
+      <ellipse
+        cx="315"
+        cy="125"
+        rx="90"
+        ry="44"
+        fill="url(#infra-violet-light)"/>
+
+      <!-- =================================================
+           SURFACE CIRCUIT TRACES
+           ================================================= -->
+
+      <g
+        fill="none"
+        stroke="#22d3ee"
+        stroke-width="1.2"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        opacity="0.75">
+
+        <path d="M 79 119 L 130 96 L 158 109"/>
+        <path d="M 111 139 L 148 122 L 169 132"/>
+        <path d="M 145 151 L 175 165 L 204 152"/>
+        <path d="M 137 77 L 176 95 L 196 86"/>
+        <path d="M 188 55 L 211 66"/>
+
+      </g>
+
+      <g
+        fill="none"
+        stroke="#c084fc"
+        stroke-width="1.2"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        opacity="0.75">
+
+        <path d="M 371 118 L 328 98 L 302 110"/>
+        <path d="M 337 139 L 308 126 L 282 138"/>
+        <path d="M 306 152 L 278 165 L 251 152"/>
+        <path d="M 313 78 L 276 95 L 254 85"/>
+        <path d="M 255 55 L 235 64"/>
+
+      </g>
+
+      <!-- Circuit Connection Points -->
+
+      <g fill="#67e8f9">
+
+        <circle cx="79" cy="119" r="2"/>
+        <circle cx="158" cy="109" r="2"/>
+        <circle cx="111" cy="139" r="2"/>
+        <circle cx="204" cy="152" r="2"/>
+        <circle cx="196" cy="86" r="2"/>
+
+      </g>
+
+      <g fill="#d8b4fe">
+
+        <circle cx="371" cy="118" r="2"/>
+        <circle cx="302" cy="110" r="2"/>
+        <circle cx="337" cy="139" r="2"/>
+        <circle cx="251" cy="152" r="2"/>
+        <circle cx="254" cy="85" r="2"/>
+
+      </g>
+
+      <!-- Front Illuminated Top Edge -->
+
+      <path
+        d="
+          M 37 121
+          Q 39 125 45 128
+          L 211 204
+          Q 225 210 239 204
+          L 405 128
+          Q 411 125 413 121
+        "
+        fill="none"
+        stroke="url(#infra-edge-gradient)"
+        stroke-width="2.5"
+        filter="url(#infra-edge-glow)"/>
+
+      
+<!-- Cyan Glass Bevel -->
+
+<path
+  d="
+    M 38 128
+    L 211 207
+    Q 218 210 225 210
+  "
+  stroke="url(#infra-bevel-cyan)"
+  stroke-width="2.4"
+  stroke-linecap="round"
+  fill="none"
+  opacity="0.95"
+  filter="url(#infra-premium-glow)"/>
+
+<!-- Violet Glass Bevel -->
+
+<path
+  d="
+    M 225 210
+    Q 232 210 239 207
+    L 412 128
+  "
+  stroke="url(#infra-bevel-violet)"
+  stroke-width="2.4"
+  stroke-linecap="round"
+  fill="none"
+  opacity="0.95"
+  filter="url(#infra-premium-glow)"/>
+
+<!-- Secondary Cyan Reflection -->
+
+<path
+  d="M 40 135 L 214 215"
+  fill="none"
+  stroke="#67e8f9"
+  stroke-width="0.8"
+  stroke-linecap="round"
+  opacity="0.42"/>
+
+<!-- Secondary Violet Reflection -->
+
+<path
+  d="M 236 215 L 410 135"
+  fill="none"
+  stroke="#d8b4fe"
+  stroke-width="0.8"
+  stroke-linecap="round"
+  opacity="0.42"/>
+
+<!-- Left Corner Highlight -->
+
+<path
+  d="M 36 125 V 148"
+  fill="none"
+  stroke="#a5f3fc"
+  stroke-width="2"
+  stroke-linecap="round"
+  opacity="0.95"/>
+
+<!-- Right Corner Highlight -->
+
+<path
+  d="M 414 125 V 148"
+  fill="none"
+  stroke="#e9d5ff"
+  stroke-width="2"
+  stroke-linecap="round"
+  opacity="0.95"/>
+
+<!-- Front Corner Highlight -->
+
+<path
+  d="M 225 211 V 238"
+  fill="none"
+  stroke="#bfdbfe"
+  stroke-width="2"
+  stroke-linecap="round"
+  opacity="0.75"/>
+
+
+<!-- =================================================
+           LEFT SERVER VENT
+           ================================================= -->
+
+      <g transform="matrix(1 0.46 0 1 51 140)">
+
+        <rect
+          x="0"
+          y="0"
+          width="70"
+          height="17"
+          rx="3"
+          fill="#031426"
+          stroke="#0e7490"
+          stroke-width="1"/>
+
+        <g
+          stroke="#155e75"
+          stroke-width="2"
+          stroke-linecap="round">
+
+          <path d="M 7 4 V 13"/>
+          <path d="M 13 4 V 13"/>
+          <path d="M 19 4 V 13"/>
+          <path d="M 25 4 V 13"/>
+          <path d="M 31 4 V 13"/>
+          <path d="M 37 4 V 13"/>
+          <path d="M 43 4 V 13"/>
+          <path d="M 49 4 V 13"/>
+          <path d="M 55 4 V 13"/>
+          <path d="M 61 4 V 13"/>
+
+        </g>
+
+      </g>
+
+      <!-- =================================================
+           SERVER STATUS INDICATORS
+           ================================================= -->
+
+      <g transform="matrix(1 0.46 0 1 146 184)">
+
+        <rect
+          x="0"
+          y="0"
+          width="57"
+          height="16"
+          rx="4"
+          fill="#06172b"
+          stroke="#0e7490"
+          stroke-width="0.8"/>
+
+        <g filter="url(#infra-led-glow)">
+
+          <circle
+            class="server-led"
+            cx="12"
+            cy="8"
+            r="3"
+            fill="#00f5ff"/>
+
+          <circle
+            class="server-led"
+            cx="28"
+            cy="8"
+            r="3"
+            fill="#22d3ee"/>
+
+          <circle
+            class="server-led"
+            cx="44"
+            cy="8"
+            r="3"
+            fill="#67e8f9"/>
+
+        </g>
+
+      </g>
+
+      <!-- =================================================
+           RIGHT SERVER PANEL
+           ================================================= -->
+
+      <g transform="matrix(1 -0.46 0 1 264 201)">
+
+        <rect
+          width="93"
+          height="17"
+          rx="4"
+          fill="#120f30"
+          stroke="#7c3aed"
+          stroke-width="0.8"/>
+
+        <rect
+          x="8"
+          y="6"
+          width="48"
+          height="4"
+          rx="2"
+          fill="#312e81"/>
+
+        <rect
+          x="8"
+          y="6"
+          width="32"
+          height="4"
+          rx="2"
+          fill="#a78bfa"/>
+
+        <circle
+          class="server-led"
+          cx="70"
+          cy="8"
+          r="2.8"
+          fill="#c084fc"
+          filter="url(#infra-led-glow)"/>
+
+        <circle
+          class="server-led"
+          cx="82"
+          cy="8"
+          r="2.8"
+          fill="#e879f9"
+          filter="url(#infra-led-glow)"/>
+
+      </g>
+
+    </g>
+
+  </defs>
+
+  <!-- ======================================================
+       AMBIENT FLOOR SHADOW
+       ====================================================== -->
+
+  <g class="infra-floor-shadow">
+
+    <ellipse
+      cx="225"
+      cy="445"
+      rx="160"
+      ry="35"
+      fill="#020617"
+      opacity="0.65"
+      filter="url(#infra-shadow)"/>
+
+    <ellipse
+      cx="165"
+      cy="444"
+      rx="105"
+      ry="25"
+      fill="#00e5ff"
+      opacity="0.20"
+      filter="url(#infra-shadow)"/>
+
+    <ellipse
+      cx="295"
+      cy="444"
+      rx="105"
+      ry="25"
+      fill="#a855f7"
+      opacity="0.23"
+      filter="url(#infra-shadow)"/>
+
+  </g>
+
+  <!-- ======================================================
+       EXTERNAL PIPELINE CONNECTIONS
+       To be added during Step 8.6.5
+       ====================================================== -->
+
+  <!-- ====================================================
+     ANIMATED INFRASTRUCTURE CONNECTIONS
+     ==================================================== -->
+
+<g id="infra-external-connections">
+
+  <!-- Docker Connection -->
+
+  <g class="infra-route infra-route-docker">
+
+    <!-- Background Track -->
+
+    <path
+      d="M 415 140 H 450 V 103 H 486"
+      fill="none"
+      stroke="#22d3ee"
+      stroke-width="1"
+      opacity="0.25"
+      stroke-linejoin="round"/>
+
+    <!-- Animated Flow -->
+
+    <path
+      class="infra-flow-line"
+      d="M 415 140 H 450 V 103 H 486"
+      fill="none"
+      stroke="#22d3ee"
+      stroke-width="2.5"
+      stroke-dasharray="5 7"
+      stroke-linecap="round"
+      stroke-linejoin="round"/>
+
+    <!-- Server Connection Port -->
+
+    <circle
+      class="infra-port"
+      cx="415"
+      cy="140"
+      r="4"
+      fill="#00f5ff"
+      filter="url(#infra-led-glow)"/>
+
+    <!-- Platform Connection Port -->
+
+    <circle
+      class="infra-port"
+      cx="486"
+      cy="103"
+      r="3"
+      fill="#67e8f9"
+      filter="url(#infra-led-glow)"/>
+
+  </g>
+
+  <!-- Terraform Connection -->
+
+  <g class="infra-route infra-route-terraform">
+
+    <!-- Background Track -->
+
+    <path
+      d="M 415 250 H 460 V 257 H 502"
+      fill="none"
+      stroke="#818cf8"
+      stroke-width="1"
+      opacity="0.28"
+      stroke-linejoin="round"/>
+
+    <!-- Animated Flow -->
+
+    <path
+      class="infra-flow-line"
+      d="M 415 250 H 460 V 257 H 502"
+      fill="none"
+      stroke="#a78bfa"
+      stroke-width="2.5"
+      stroke-dasharray="5 7"
+      stroke-linecap="round"
+      stroke-linejoin="round"/>
+
+    <!-- Server Connection Port -->
+
+    <circle
+      class="infra-port"
+      cx="415"
+      cy="250"
+      r="4"
+      fill="#a78bfa"
+      filter="url(#infra-led-glow)"/>
+
+    <!-- Platform Connection Port -->
+
+    <circle
+      class="infra-port"
+      cx="502"
+      cy="257"
+      r="3"
+      fill="#c084fc"
+      filter="url(#infra-led-glow)"/>
+
+  </g>
+
+  <!-- Git Connection -->
+
+  <g class="infra-route infra-route-git">
+
+    <!-- Background Track -->
+
+    <path
+      d="M 415 360 H 450 V 411 H 486"
+      fill="none"
+      stroke="#c084fc"
+      stroke-width="1"
+      opacity="0.25"
+      stroke-linejoin="round"/>
+
+    <!-- Animated Flow -->
+
+    <path
+      class="infra-flow-line"
+      d="M 415 360 H 450 V 411 H 486"
+      fill="none"
+      stroke="#c084fc"
+      stroke-width="2.5"
+      stroke-dasharray="5 7"
+      stroke-linecap="round"
+      stroke-linejoin="round"/>
+
+    <!-- Server Connection Port -->
+
+    <circle
+      class="infra-port"
+      cx="415"
+      cy="360"
+      r="4"
+      fill="#c084fc"
+      filter="url(#infra-led-glow)"/>
+
+    <!-- Platform Connection Port -->
+
+    <circle
+      class="infra-port"
+      cx="486"
+      cy="411"
+      r="3"
+      fill="#d8b4fe"
+      filter="url(#infra-led-glow)"/>
+
+  </g>
+
+</g>
+
+
+  <!-- ======================================================
+       SERVER STACK
+       ====================================================== -->
+
+  <g id="infra-server-stack">
+
+    <!-- Bottom Server Layer -->
+
+    <g transform="translate(0 220)">
+
+      <g id="infra-bottom-layer" class="infra-layer">
+
+        <use
+          href="#infra-server-unit"
+          xlink:href="#infra-server-unit"/>
+
+      </g>
+
+    </g>
+
+    <!-- Lower Internal Connections -->
+
+    <g
+      class="infra-internal-links"
+      fill="none"
+      stroke-width="1.5"
+      stroke-dasharray="3 5"
+      opacity="0.8">
+
+      <path
+        d="M 110 300 V 348"
+        stroke="#22d3ee"/>
+
+      <path
+        d="M 225 350 V 400"
+        stroke="#60a5fa"/>
+
+      <path
+        d="M 340 300 V 348"
+        stroke="#c084fc"/>
+
+    </g>
+
+    <!-- Middle Server Layer -->
+
+    <g transform="translate(0 110)">
+
+      <g id="infra-middle-layer" class="infra-layer">
+
+        <use
+          href="#infra-server-unit"
+          xlink:href="#infra-server-unit"/>
+
+      </g>
+
+    </g>
+
+    <!-- Upper Internal Connections -->
+
+    <g
+      class="infra-internal-links"
+      fill="none"
+      stroke-width="1.5"
+      stroke-dasharray="3 5"
+      opacity="0.8">
+
+      <path
+        d="M 110 190 V 238"
+        stroke="#22d3ee"/>
+
+      <path
+        d="M 225 240 V 290"
+        stroke="#60a5fa"/>
+
+      <path
+        d="M 340 190 V 238"
+        stroke="#c084fc"/>
+
+    </g>
+
+    <!-- Top Server Layer -->
+
+    <g id="infra-top-layer" class="infra-layer">
+
+      <use
+        href="#infra-server-unit"
+        xlink:href="#infra-server-unit"/>
+
+      <!-- Kubernetes Icon — Step 8.6.4 -->
+
+      <g id="infra-kubernetes-icon">
+
+  <g transform="translate(225 116) scale(1.15 0.68)">
+
+    <!-- Ambient Icon Glow -->
+
+    <circle
+      cx="0"
+      cy="0"
+      r="80"
+      fill="url(#infra-cyan-light)"
+      opacity="0.85"/>
+
+    <!-- Kubernetes Wheel -->
+
+    <g
+      fill="none"
+      stroke="#ffffff"
+      stroke-width="5.5"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+      filter="url(#infra-edge-glow)">
+
+      <!-- Outer Ring -->
+
+      <circle
+        cx="0"
+        cy="0"
+        r="39"
+        stroke-width="5.5"/>
+
+      <!-- Seven Spokes -->
+
+      <g transform="rotate(0)">
+        <path d="M 0 -10 V -50"/>
+        <path d="M -2 -50 H 2"/>
+      </g>
+
+      <g transform="rotate(51.4286)">
+        <path d="M 0 -10 V -50"/>
+        <path d="M -2 -50 H 2"/>
+      </g>
+
+      <g transform="rotate(102.8571)">
+        <path d="M 0 -10 V -50"/>
+        <path d="M -2 -50 H 2"/>
+      </g>
+
+      <g transform="rotate(154.2857)">
+        <path d="M 0 -10 V -50"/>
+        <path d="M -2 -50 H 2"/>
+      </g>
+
+      <g transform="rotate(205.7143)">
+        <path d="M 0 -10 V -50"/>
+        <path d="M -2 -50 H 2"/>
+      </g>
+
+      <g transform="rotate(257.1429)">
+        <path d="M 0 -10 V -50"/>
+        <path d="M -2 -50 H 2"/>
+      </g>
+
+      <g transform="rotate(308.5714)">
+        <path d="M 0 -10 V -50"/>
+        <path d="M -2 -50 H 2"/>
+      </g>
+
+      <!-- Central Hub -->
+
+      <circle
+        cx="0"
+        cy="0"
+        r="10"
+        fill="#103455"
+        stroke-width="5"/>
+
+      <circle
+        cx="0"
+        cy="0"
+        r="2.5"
+        fill="#ffffff"
+        stroke="none"/>
+
+    </g>
+
+  </g>
+
+</g>
+
+
+    </g>
+
+  </g>
+
+  <!-- ======================================================
+       SATELLITE TECHNOLOGY NODES
+       To be added during Step 8.6.4
+       ====================================================== -->
+
+  <g id="infra-docker-node" transform="translate(554 91)">
+
+  <g class="infra-node infra-node-docker">
+
+    <!-- Platform Glow -->
+
+    <ellipse
+      cx="0"
+      cy="17"
+      rx="82"
+      ry="48"
+      fill="url(#infra-cyan-light)"
+      opacity="0.75"/>
+
+    <!-- Left Glass Face -->
+
+    <path
+      d="
+        M -68 0
+        L 0 32
+        L 0 52
+        Q -4 52 -8 50
+        L -61 25
+        Q -68 22 -68 16
+        Z
+      "
+      fill="#07354c"
+      stroke="#22d3ee"
+      stroke-width="1.5"/>
+
+    <!-- Right Glass Face -->
+
+    <path
+      d="
+        M 68 0
+        L 0 32
+        L 0 52
+        Q 4 52 8 50
+        L 61 25
+        Q 68 22 68 16
+        Z
+      "
+      fill="#102447"
+      stroke="#60a5fa"
+      stroke-width="1.5"/>
+
+    <!-- Platform Surface -->
+
+    <path
+      d="
+        M -61 -6
+        L -8 -31
+        Q 0 -35 8 -31
+        L 61 -6
+        Q 75 0 61 6
+        L 8 31
+        Q 0 35 -8 31
+        L -61 6
+        Q -75 0 -61 -6
+        Z
+      "
+      fill="url(#infra-top-glass)"
+      stroke="#67e8f9"
+      stroke-width="1.8"/>
+
+    <!-- Neon Front Edge -->
+
+    <path
+      d="
+        M -66 3
+        L -8 31
+        Q 0 35 8 31
+        L 66 3
+      "
+      fill="none"
+      stroke="#22d3ee"
+      stroke-width="1.8"
+      filter="url(#infra-edge-glow)"/>
+
+    <!-- Docker Symbol -->
+
+    <g
+      class="infra-tech-icon"
+      transform="translate(0 -3) scale(0.87 0.72)"
+      fill="#e0f7ff">
+
+      <!-- Containers -->
+
+      <rect x="-26" y="-9" width="9" height="8" rx="1"/>
+      <rect x="-15" y="-9" width="9" height="8" rx="1"/>
+      <rect x="-4" y="-9" width="9" height="8" rx="1"/>
+      <rect x="7" y="-9" width="9" height="8" rx="1"/>
+      <rect x="18" y="-9" width="9" height="8" rx="1"/>
+
+      <rect x="-15" y="-19" width="9" height="8" rx="1"/>
+      <rect x="-4" y="-19" width="9" height="8" rx="1"/>
+      <rect x="7" y="-19" width="9" height="8" rx="1"/>
+
+      <rect x="-4" y="-29" width="9" height="8" rx="1"/>
+
+      <!-- Whale Body -->
+
+      <path
+        d="
+          M -35 2
+          H 22
+          Q 29 2 33 -2
+          Q 30 -9 34 -15
+          Q 41 -12 42 -5
+          Q 48 -7 52 -4
+          Q 47 3 39 3
+          Q 33 24 5 25
+          H -7
+          Q -31 24 -35 2
+          Z
+        "/>
+
+      <!-- Eye -->
+
+      <circle
+        cx="-21"
+        cy="9"
+        r="2"
+        fill="#0b3550"/>
+
+    </g>
+
+    <!-- Connection Point -->
+
+    <circle
+      cx="-68"
+      cy="12"
+      r="3"
+      fill="#67e8f9"
+      filter="url(#infra-led-glow)"/>
+
+  </g>
+
+</g>
+
+
+  <g id="infra-terraform-node" transform="translate(570 245)">
+
+  <g class="infra-node infra-node-terraform">
+
+    <!-- Platform Glow -->
+
+    <ellipse
+      cx="0"
+      cy="17"
+      rx="82"
+      ry="48"
+      fill="url(#infra-violet-light)"
+      opacity="0.85"/>
+
+    <!-- Left Glass Face -->
+
+    <path
+      d="
+        M -68 0
+        L 0 32
+        L 0 52
+        Q -4 52 -8 50
+        L -61 25
+        Q -68 22 -68 16
+        Z
+      "
+      fill="#142754"
+      stroke="#818cf8"
+      stroke-width="1.5"/>
+
+    <!-- Right Glass Face -->
+
+    <path
+      d="
+        M 68 0
+        L 0 32
+        L 0 52
+        Q 4 52 8 50
+        L 61 25
+        Q 68 22 68 16
+        Z
+      "
+      fill="#351765"
+      stroke="#c084fc"
+      stroke-width="1.5"/>
+
+    <!-- Platform Surface -->
+
+    <path
+      d="
+        M -61 -6
+        L -8 -31
+        Q 0 -35 8 -31
+        L 61 -6
+        Q 75 0 61 6
+        L 8 31
+        Q 0 35 -8 31
+        L -61 6
+        Q -75 0 -61 -6
+        Z
+      "
+      fill="url(#infra-top-glass)"
+      stroke="#c4b5fd"
+      stroke-width="1.8"/>
+
+    <!-- Neon Front Edge -->
+
+    <path
+      d="
+        M -66 3
+        L -8 31
+        Q 0 35 8 31
+        L 66 3
+      "
+      fill="none"
+      stroke="#a78bfa"
+      stroke-width="1.8"
+      filter="url(#infra-edge-glow)"/>
+
+    <!-- Terraform Symbol -->
+
+    <g
+      class="infra-tech-icon"
+      transform="translate(0 -1) scale(0.9 0.75)">
+
+      <!-- Left Block -->
+
+      <path
+        d="M -30 -27 L -11 -16 V 6 L -30 -5 Z"
+        fill="#c4b5fd"/>
+
+      <!-- Centre Block -->
+
+      <path
+        d="M -8 -15 L 11 -4 V 18 L -8 7 Z"
+        fill="#a78bfa"/>
+
+      <!-- Right Block -->
+
+      <path
+        d="M 14 -4 L 33 -15 V 7 L 14 18 Z"
+        fill="#8b5cf6"/>
+
+      <!-- Bottom Block -->
+
+      <path
+        d="M -8 10 L 11 21 V 35 L -8 24 Z"
+        fill="#c084fc"/>
+
+    </g>
+
+    <!-- Connection Point -->
+
+    <circle
+      cx="-68"
+      cy="12"
+      r="3"
+      fill="#c084fc"
+      filter="url(#infra-led-glow)"/>
+
+  </g>
+
+</g>
+
+
+  <g id="infra-git-node" transform="translate(554 399)">
+
+  <g class="infra-node infra-node-git">
+
+    <!-- Platform Glow -->
+
+    <ellipse
+      cx="0"
+      cy="17"
+      rx="82"
+      ry="48"
+      fill="url(#infra-violet-light)"
+      opacity="0.75"/>
+
+    <!-- Left Glass Face -->
+
+    <path
+      d="
+        M -68 0
+        L 0 32
+        L 0 52
+        Q -4 52 -8 50
+        L -61 25
+        Q -68 22 -68 16
+        Z
+      "
+      fill="#172554"
+      stroke="#818cf8"
+      stroke-width="1.5"/>
+
+    <!-- Right Glass Face -->
+
+    <path
+      d="
+        M 68 0
+        L 0 32
+        L 0 52
+        Q 4 52 8 50
+        L 61 25
+        Q 68 22 68 16
+        Z
+      "
+      fill="#3b1767"
+      stroke="#d8b4fe"
+      stroke-width="1.5"/>
+
+    <!-- Platform Surface -->
+
+    <path
+      d="
+        M -61 -6
+        L -8 -31
+        Q 0 -35 8 -31
+        L 61 -6
+        Q 75 0 61 6
+        L 8 31
+        Q 0 35 -8 31
+        L -61 6
+        Q -75 0 -61 -6
+        Z
+      "
+      fill="url(#infra-top-glass)"
+      stroke="#d8b4fe"
+      stroke-width="1.8"/>
+
+    <!-- Neon Front Edge -->
+
+    <path
+      d="
+        M -66 3
+        L -8 31
+        Q 0 35 8 31
+        L 66 3
+      "
+      fill="none"
+      stroke="#c084fc"
+      stroke-width="1.8"
+      filter="url(#infra-edge-glow)"/>
+
+    <!-- Git Branch Symbol -->
+
+    <g
+      class="infra-tech-icon"
+      transform="translate(-1 0) scale(1 0.82)"
+      fill="none"
+      stroke="#ede9fe"
+      stroke-width="4.5"
+      stroke-linecap="round"
+      stroke-linejoin="round">
+
+      <!-- Main Branch -->
+
+      <path d="M -14 -15 V 16"/>
+
+      <!-- Feature Branch -->
+
+      <path
+        d="
+          M -14 9
+          C -14 -2 16 9 16 -10
+        "/>
+
+      <!-- Commit Nodes -->
+
+      <circle
+        cx="-14"
+        cy="-20"
+        r="5"
+        fill="#24164e"/>
+
+      <circle
+        cx="-14"
+        cy="21"
+        r="5"
+        fill="#24164e"/>
+
+      <circle
+        cx="16"
+        cy="-15"
+        r="5"
+        fill="#24164e"/>
+
+    </g>
+
+    <!-- Connection Point -->
+
+    <circle
+      cx="-68"
+      cy="12"
+      r="3"
+      fill="#d8b4fe"
+      filter="url(#infra-led-glow)"/>
+
+  </g>
+
+</g>
+
+
+<!-- ====================================================
+     INFRASTRUCTURE ANIMATION SYSTEM
+     ==================================================== -->
+
+<style id="infra-animation-styles">
+
+  /* ==================================================
+     01. SERVER FLOATING ANIMATIONS
+     ================================================== */
+
+  @keyframes infra-float-top {
+
+    0%, 100% {
+      transform: translateY(0);
+    }
+
+    50% {
+      transform: translateY(-10px);
+    }
+  }
+
+  @keyframes infra-float-middle {
+
+    0%, 100% {
+      transform: translateY(0);
+    }
+
+    50% {
+      transform: translateY(-7px);
+    }
+  }
+
+  @keyframes infra-float-bottom {
+
+    0%, 100% {
+      transform: translateY(0);
+    }
+
+    50% {
+      transform: translateY(-5px);
+    }
+  }
+
+  /* ==================================================
+     02. DATA FLOW ANIMATION
+     ================================================== */
+
+  @keyframes infra-data-flow {
+
+    from {
+      stroke-dashoffset: 24;
+    }
+
+    to {
+      stroke-dashoffset: 0;
+    }
+  }
+
+  /* ==================================================
+     03. INTERNAL CONNECTION FLOW
+     ================================================== */
+
+  @keyframes infra-internal-flow {
+
+    from {
+      stroke-dashoffset: 16;
+    }
+
+    to {
+      stroke-dashoffset: 0;
+    }
+  }
+
+  /* ==================================================
+     04. SERVER LED ANIMATION
+     ================================================== */
+
+  @keyframes infra-led-pulse {
+
+    0%, 100% {
+      opacity: 1;
+    }
+
+    50% {
+      opacity: 0.45;
+    }
+  }
+
+  /* ==================================================
+     05. CONNECTION PORT ANIMATION
+     ================================================== */
+
+  @keyframes infra-port-pulse {
+
+    0%, 100% {
+      opacity: 0.7;
+    }
+
+    50% {
+      opacity: 1;
+    }
+  }
+
+  /* ==================================================
+     06. KUBERNETES ICON ILLUMINATION
+     ================================================== */
+
+  @keyframes infra-kubernetes-glow {
+
+    0%, 100% {
+      opacity: 0.88;
+    }
+
+    50% {
+      opacity: 1;
+    }
+  }
+
+  /* ==================================================
+     07. FLOOR SHADOW DEPTH
+     ================================================== */
+
+  @keyframes infra-shadow-breathe {
+
+    0%, 100% {
+      opacity: 1;
+      transform: scaleX(1);
+    }
+
+    50% {
+      opacity: 0.75;
+      transform: scaleX(0.94);
+    }
+  }
+
+  /* ==================================================
+     08. ENABLE ANIMATIONS
+     ================================================== */
+
+  @media (prefers-reduced-motion: no-preference) {
+
+    /* Top Server + Docker + Connection */
+
+    #infra-top-layer,
+    .infra-node-docker,
+    .infra-route-docker {
+      animation: infra-float-top 6s ease-in-out infinite;
+    }
+
+    /* Middle Server + Terraform + Connection */
+
+    #infra-middle-layer,
+    .infra-node-terraform,
+    .infra-route-terraform {
+      animation: infra-float-middle 7s ease-in-out infinite;
+    }
+
+    /* Bottom Server + Git + Connection */
+
+    #infra-bottom-layer,
+    .infra-node-git,
+    .infra-route-git {
+      animation: infra-float-bottom 8s ease-in-out infinite;
+    }
+
+    /* External Pipeline Flow */
+
+    .infra-flow-line {
+      animation: infra-data-flow 2s linear infinite;
+    }
+
+    .infra-route-terraform .infra-flow-line {
+      animation-delay: -0.65s;
+    }
+
+    .infra-route-git .infra-flow-line {
+      animation-delay: -1.3s;
+    }
+
+    /* Internal Server Connections */
+
+    .infra-internal-links path {
+      animation: infra-internal-flow 1.8s linear infinite;
+    }
+
+    /* Server LEDs */
+
+    .server-led {
+      animation: infra-led-pulse 3s ease-in-out infinite;
+    }
+
+    .server-led:nth-of-type(2) {
+      animation-delay: -1s;
+    }
+
+    .server-led:nth-of-type(3) {
+      animation-delay: -2s;
+    }
+
+    /* Connection Ports */
+
+    .infra-port {
+      animation: infra-port-pulse 2.4s ease-in-out infinite;
+    }
+
+    /* Kubernetes Lighting */
+
+    #infra-kubernetes-icon {
+      animation: infra-kubernetes-glow 5s ease-in-out infinite;
+    }
+
+    /* Floor Shadow */
+
+    .infra-floor-shadow {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: infra-shadow-breathe 8s ease-in-out infinite;
+    }
+
+  }
+
+  /* ==================================================
+     09. LIGHT THEME ADJUSTMENTS
+     ================================================== */
+
+  [data-theme="light"] .infra-floor-shadow {
+    opacity: 0.45;
+  }
+
+  [data-theme="light"] .infra-flow-line {
+    stroke-width: 2.5;
+  }
+
+  [data-theme="light"] .infra-route-docker .infra-flow-line {
+    stroke: #0891b2;
+  }
+
+  [data-theme="light"] .infra-route-terraform .infra-flow-line {
+    stroke: #7c3aed;
+  }
+
+  [data-theme="light"] .infra-route-git .infra-flow-line {
+    stroke: #9333ea;
+  }
+
+  /* ==================================================
+     10. MOBILE OPTIMIZATION
+     ================================================== */
+
+  @media (max-width: 768px) {
+
+    .infra-flow-line {
+      stroke-width: 2.5;
+    }
+
+    .infra-internal-links {
+      opacity: 0.65;
+    }
+
+  }
+
+  /* ==================================================
+     11. PAUSE ANIMATION SUPPORT
+     ================================================== */
+
+  .motion-paused .infrastructure-svg *,
+  .infrastructure-svg.motion-paused * {
+    animation-play-state: paused !important;
+  }
+
+  /* ==================================================
+     12. ACCESSIBILITY
+     ================================================== */
+
+  @media (prefers-reduced-motion: reduce) {
+
+    .infrastructure-svg * {
+      animation: none !important;
+      transition: none !important;
+    }
+
+  }
+
+  /* ==================================================
+     13. PRINT OPTIMIZATION
+     ================================================== */
+
+  @media print {
+
+    .infrastructure-svg * {
+      animation: none !important;
+    }
+
+  }
+
+</style>
+
+</svg>

@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: project
 title: "EKS Observability Platform with Prometheus, Grafana, and FastAPI"
 category: "Personal"
 order: 93

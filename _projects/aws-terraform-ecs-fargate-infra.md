@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: project
 title: "Scalable AWS Infrastructure with Terraform & ECS Fargate"
 category: "Personal"
 order: 99

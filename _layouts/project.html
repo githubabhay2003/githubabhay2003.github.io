@@ -1,0 +1,131 @@
+---
+layout: default
+---
+
+<article class="project-detail">
+
+  <div class="container">
+
+    <!-- Back Navigation -->
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="{{ '/projects/' | relative_url }}">
+        ← Back to Projects
+      </a>
+    </nav>
+
+    <!-- Project Header -->
+    <header class="project-header">
+
+      <div class="project-meta">
+
+        {% if page.category %}
+          <span class="section-label">
+            {{ page.category | escape }} Project
+          </span>
+        {% endif %}
+
+        {% if page.featured %}
+          <span class="featured-badge">
+            Featured
+          </span>
+        {% endif %}
+
+      </div>
+
+      <!-- Prevent duplicate titles in existing Markdown -->
+      {% unless content contains '<h1' %}
+        <h1 class="project-title">
+          {{ page.title | escape }}
+        </h1>
+      {% endunless %}
+
+      <!-- Project Summary -->
+      {% if page.summary %}
+        <p class="project-summary">
+          {{ page.summary | escape }}
+        </p>
+      {% endif %}
+
+      <!-- Technology Stack -->
+      {% if page.technologies %}
+        {% assign technologies = page.technologies %}
+      {% elsif page.tech-stack %}
+        {% assign technologies = page.tech-stack | split: "," %}
+      {% else %}
+        {% assign technologies = nil %}
+      {% endif %}
+
+      {% if technologies %}
+        <div class="tag-list">
+          {% for technology in technologies %}
+            <span class="tech-tag">
+              {{ technology | strip | escape }}
+            </span>
+          {% endfor %}
+        </div>
+      {% endif %}
+
+      <!-- Project Actions -->
+      <div class="project-actions">
+
+        {% if page.github-link %}
+          <a
+            href="{{ page.github-link | escape }}"
+            class="btn btn-primary"
+            target="_blank"
+            rel="noopener noreferrer">
+            View on GitHub ↗
+          </a>
+        {% endif %}
+
+        {% if page.demo_link %}
+          <a
+            href="{{ page.demo_link | escape }}"
+            class="btn btn-secondary"
+            target="_blank"
+            rel="noopener noreferrer">
+            Live Demo ↗
+          </a>
+        {% endif %}
+
+        {% if page.medium_link %}
+          <a
+            href="{{ page.medium_link | escape }}"
+            class="btn btn-secondary"
+            target="_blank"
+            rel="noopener noreferrer">
+            Read Article ↗
+          </a>
+        {% endif %}
+
+      </div>
+
+    </header>
+
+    <!-- Architecture Diagram -->
+    {% if page.architecture_image %}
+      <figure class="project-architecture">
+        <img
+          src="{{ page.architecture_image | relative_url | escape }}"
+          alt="{{ page.title | escape }} architecture diagram"
+          loading="lazy">
+      </figure>
+    {% endif %}
+
+    <!-- Project Documentation -->
+    <div class="markdown-content">
+      {{ content }}
+    </div>
+
+    <!-- Bottom Navigation -->
+    <footer class="project-footer">
+      <a
+        href="{{ '/projects/' | relative_url }}"
+        class="btn btn-secondary">
+        ← Explore More Projects
+      </a>
+    </footer>
+
+  </div>
+
+</article>

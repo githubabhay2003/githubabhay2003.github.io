@@ -1,0 +1,631 @@
+/* ==========================================================
+   ABHAY KUMAR SAINI — DEVOPS PORTFOLIO
+   Responsive Navigation Bar
+   ========================================================== */
+
+/* ==========================================================
+   01. STICKY HEADER
+   ========================================================== */
+
+.site-header {
+  position: sticky;
+  top: 0;
+  width: 100%;
+  z-index: var(--z-navbar);
+
+  background-color: var(--bg-primary);
+  border-bottom: 1px solid var(--border-primary);
+
+  transition:
+    background-color var(--transition-normal),
+    border-color var(--transition-normal),
+    box-shadow var(--transition-normal);
+}
+
+/* Glass Background */
+
+@supports (backdrop-filter: blur(18px)) or
+          (-webkit-backdrop-filter: blur(18px)) {
+
+  .site-header {
+    background-color: var(--bg-navbar);
+    backdrop-filter: blur(18px) saturate(150%);
+    -webkit-backdrop-filter: blur(18px) saturate(150%);
+  }
+}
+
+/* Header After Scrolling */
+
+.site-header.scrolled {
+  border-bottom-color: var(--border-accent);
+  box-shadow: var(--shadow-md);
+}
+
+/* ==========================================================
+   02. NAVIGATION CONTAINER
+   ========================================================== */
+
+.navbar {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: var(--navbar-height);
+  gap: var(--space-6);
+}
+
+.navbar [hidden] {
+  display: none !important;
+}
+
+/* ==========================================================
+   03. PERSONAL BRAND
+   ========================================================== */
+
+.nav-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-3);
+  flex-shrink: 0;
+
+  color: var(--text-primary);
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.nav-brand:hover {
+  color: var(--text-primary);
+}
+
+.nav-logo {
+  display: inline-flex;
+  align-items: center;
+
+  color: var(--accent-primary);
+  font-family: var(--font-mono);
+  font-weight: var(--font-bold);
+  font-size: 1.65rem;
+  line-height: 1;
+  letter-spacing: -0.12em;
+
+  transition:
+    text-shadow var(--transition-normal),
+    transform var(--transition-normal);
+}
+
+.nav-brand-name {
+  color: var(--text-primary);
+  font-family: var(--font-heading);
+  font-size: 1.35rem;
+  font-weight: var(--font-bold);
+  letter-spacing: -0.04em;
+  line-height: 1.2;
+}
+
+.nav-brand:hover .nav-logo {
+  text-shadow: 0 0 18px rgba(34, 211, 238, 0.65);
+  transform: translateX(2px);
+}
+
+/* ==========================================================
+   04. DESKTOP NAVIGATION MENU
+   ========================================================== */
+
+.nav-menu {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(1rem, 2vw, 2rem);
+
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.nav-item {
+  display: flex;
+  align-items: center;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-link {
+  position: relative;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  min-height: 44px;
+  padding: var(--space-2) 0;
+
+  color: var(--text-secondary);
+  font-family: var(--font-body);
+  font-size: 0.925rem;
+  font-weight: var(--font-medium);
+  line-height: 1.4;
+  white-space: nowrap;
+  text-decoration: none;
+
+  transition: color var(--transition-normal);
+}
+
+/* ==========================================================
+   05. ANIMATED NAVIGATION UNDERLINE
+   ========================================================== */
+
+.nav-link::after {
+  content: "";
+
+  position: absolute;
+  left: 0;
+  bottom: 3px;
+
+  width: 100%;
+  height: 2px;
+
+  background: var(--gradient-primary);
+  border-radius: var(--radius-full);
+
+  transform: scaleX(0);
+  transform-origin: left;
+
+  transition: transform 300ms var(--ease-out);
+}
+
+.nav-link:hover,
+.nav-link:focus-visible {
+  color: var(--accent-primary);
+}
+
+.nav-link:hover::after,
+.nav-link:focus-visible::after {
+  transform: scaleX(1);
+}
+
+/* Active Navigation Link */
+
+.nav-link.active,
+.nav-link[aria-current="page"] {
+  color: var(--accent-primary);
+  font-weight: var(--font-semibold);
+}
+
+.nav-link.active::after,
+.nav-link[aria-current="page"]::after {
+  transform: scaleX(1);
+}
+
+/* ==========================================================
+   06. NAVIGATION ACTIONS
+   ========================================================== */
+
+.nav-actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: var(--space-4);
+  flex-shrink: 0;
+}
+
+/* ==========================================================
+   07. THEME TOGGLE
+   ========================================================== */
+
+.theme-toggle {
+  position: relative;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 44px;
+  height: 44px;
+  padding: 0;
+
+  background: transparent;
+  color: var(--text-primary);
+
+  border: 1px solid transparent;
+  border-radius: var(--radius-md);
+
+  cursor: pointer;
+
+  transition:
+    color var(--transition-normal),
+    background-color var(--transition-normal),
+    border-color var(--transition-normal);
+}
+
+.theme-toggle:hover {
+  color: var(--accent-primary);
+  background-color: var(--bg-tertiary);
+  border-color: var(--border-primary);
+}
+
+.theme-toggle svg {
+  width: 23px;
+  height: 23px;
+
+  transition:
+    transform 400ms var(--ease-out),
+    color var(--transition-normal);
+}
+
+.theme-toggle:hover svg {
+  transform: rotate(25deg);
+}
+
+/* Dark Theme — Show Sun */
+
+[data-theme="dark"] .sun-icon {
+  display: block;
+}
+
+[data-theme="dark"] .moon-icon {
+  display: none;
+}
+
+/* Light Theme — Show Moon */
+
+[data-theme="light"] .sun-icon {
+  display: none;
+}
+
+[data-theme="light"] .moon-icon {
+  display: block;
+}
+
+/* ==========================================================
+   08. CONTACT BUTTON
+   ========================================================== */
+
+.nav-contact {
+  min-height: 42px;
+  padding: 0.65rem 1.15rem;
+  font-size: var(--text-sm);
+  font-weight: var(--font-semibold);
+  letter-spacing: -0.01em;
+  white-space: nowrap;
+}
+
+.nav-contact svg {
+  width: 18px;
+  height: 18px;
+}
+
+.nav-contact:hover svg {
+  transform: translate(2px, -2px);
+}
+
+.nav-mobile-contact {
+  display: none;
+}
+
+/* ==========================================================
+   09. HAMBURGER BUTTON
+   ========================================================== */
+
+.menu-toggle {
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+
+  width: 44px;
+  height: 44px;
+  padding: 0;
+
+  background: transparent;
+  border: 1px solid transparent;
+  border-radius: var(--radius-md);
+
+  color: var(--text-primary);
+  cursor: pointer;
+
+  transition:
+    color var(--transition-normal),
+    background-color var(--transition-normal),
+    border-color var(--transition-normal);
+}
+
+.menu-toggle:hover {
+  color: var(--accent-primary);
+  background-color: var(--bg-tertiary);
+  border-color: var(--border-primary);
+}
+
+.hamburger-line {
+  display: block;
+  width: 24px;
+  height: 2px;
+
+  background-color: currentColor;
+  border-radius: var(--radius-full);
+
+  transition:
+    transform 300ms var(--ease-out),
+    opacity 200ms ease;
+}
+
+/* Hamburger to Close Icon */
+
+.menu-toggle[aria-expanded="true"] .hamburger-line:nth-child(1) {
+  transform: translateY(7px) rotate(45deg);
+}
+
+.menu-toggle[aria-expanded="true"] .hamburger-line:nth-child(2) {
+  opacity: 0;
+  transform: scaleX(0);
+}
+
+.menu-toggle[aria-expanded="true"] .hamburger-line:nth-child(3) {
+  transform: translateY(-7px) rotate(-45deg);
+}
+
+/* ==========================================================
+   10. SMALL DESKTOP & TABLET
+   ========================================================== */
+
+@media (min-width: 1025px) and (max-width: 1200px) {
+
+  .navbar {
+    gap: var(--space-4);
+  }
+
+  .nav-menu {
+    gap: var(--space-4);
+  }
+
+  .nav-link {
+    font-size: 0.875rem;
+  }
+
+  .nav-brand-name {
+    font-size: 1.2rem;
+  }
+
+  .nav-actions {
+    gap: var(--space-2);
+  }
+}
+
+/* ==========================================================
+   11. MOBILE NAVIGATION
+   ========================================================== */
+
+@media (max-width: 1024px) {
+
+  .navbar {
+    gap: var(--space-3);
+    flex-wrap: wrap;
+  }
+
+  .nav-actions {
+    gap: var(--space-2);
+    margin-left: auto;
+  }
+
+  .nav-contact {
+    display: none;
+  }
+
+  .menu-toggle {
+    display: inline-flex;
+  }
+
+  /* Navigation remains accessible without JavaScript */
+
+  .nav-menu {
+    order: 3;
+    width: 100%;
+
+    flex-direction: column;
+    align-items: stretch;
+    gap: var(--space-2);
+
+    padding: var(--space-4);
+    margin: 0;
+  }
+
+  /* Enable dropdown behaviour when JavaScript is ready */
+
+  .site-header.nav-ready .navbar {
+    flex-wrap: nowrap;
+  }
+
+  .site-header.nav-ready .nav-menu {
+    position: absolute;
+    top: calc(100% + 10px);
+    left: 0;
+    right: 0;
+
+    width: 100%;
+    max-height: calc(100vh - var(--navbar-height) - 32px);
+    max-height: calc(100dvh - var(--navbar-height) - 32px);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+
+    background-color: var(--bg-secondary);
+    border: 1px solid var(--border-primary);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-lg);
+
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+
+    transform: translateY(-12px);
+    transform-origin: top;
+
+    transition:
+      opacity 250ms ease,
+      transform 300ms var(--ease-out),
+      visibility 250ms ease;
+
+    z-index: var(--z-dropdown);
+  }
+
+  /* Open Mobile Menu */
+
+  .site-header.nav-ready .nav-menu.is-open {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+    transform: translateY(0);
+  }
+
+  /* Mobile Navigation Links */
+
+  .nav-item {
+    width: 100%;
+  }
+
+  .nav-link {
+    width: 100%;
+    min-height: 48px;
+
+    justify-content: flex-start;
+
+    padding: var(--space-3) var(--space-4);
+
+    font-size: var(--text-base);
+    font-weight: var(--font-medium);
+
+    border-radius: var(--radius-sm);
+
+    transition:
+      color var(--transition-normal),
+      background-color var(--transition-normal);
+  }
+
+  .nav-link::after {
+    display: none;
+  }
+
+  .nav-link:hover,
+  .nav-link:focus-visible {
+    background-color: var(--bg-tertiary);
+    color: var(--accent-primary);
+  }
+
+  .nav-link.active,
+  .nav-link[aria-current="page"] {
+    color: var(--accent-primary);
+    background-color: rgba(34, 211, 238, 0.08);
+  }
+
+  /* Mobile Contact Button */
+
+  .nav-mobile-contact {
+    display: flex;
+    margin-top: var(--space-2);
+    padding-top: var(--space-4);
+    border-top: 1px solid var(--border-primary);
+  }
+
+  .nav-mobile-contact .btn {
+    width: 100%;
+    min-height: 48px;
+  }
+}
+
+/* ==========================================================
+   12. MOBILE DEVICES
+   ========================================================== */
+
+@media (max-width: 768px) {
+
+  .nav-brand {
+    gap: var(--space-2);
+  }
+
+  .nav-brand-name {
+    font-size: 1.25rem;
+  }
+
+  .nav-logo {
+    font-size: 1.5rem;
+  }
+
+  .nav-actions {
+    gap: var(--space-1);
+  }
+
+  .theme-toggle,
+  .menu-toggle {
+    width: 44px;
+    height: 44px;
+  }
+
+  .theme-toggle svg {
+    width: 22px;
+    height: 22px;
+  }
+}
+
+/* ==========================================================
+   13. SMALL MOBILE DEVICES
+   ========================================================== */
+
+@media (max-width: 380px) {
+
+  .navbar {
+    gap: var(--space-1);
+  }
+
+  .nav-brand-name {
+    font-size: 1.05rem;
+  }
+
+  .nav-logo {
+    font-size: 1.3rem;
+  }
+
+  .nav-brand {
+    gap: var(--space-2);
+  }
+
+  .nav-actions {
+    gap: 0;
+  }
+}
+
+/* ==========================================================
+   14. ACCESSIBILITY
+   ========================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .nav-brand:hover .nav-logo,
+  .theme-toggle:hover svg,
+  .nav-contact:hover svg {
+    transform: none;
+  }
+
+  .site-header,
+  .nav-link,
+  .nav-link::after,
+  .nav-menu,
+  .hamburger-line,
+  .theme-toggle,
+  .theme-toggle svg {
+    transition: none;
+  }
+}
+
+@media (forced-colors: active) {
+
+  .site-header {
+    border-bottom: 1px solid CanvasText;
+  }
+
+  .nav-link.active {
+    text-decoration: underline;
+  }
+
+  .hamburger-line {
+    background-color: ButtonText;
+  }
+}

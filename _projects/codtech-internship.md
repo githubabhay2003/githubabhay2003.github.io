@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: project
 title: "DevOps Intern (CodTech IT Solutions)"
 category: "Internship"
 order: 110

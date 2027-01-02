@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: project
 title: "Linux Resource Monitoring & Alert System (LRMAS)"
 category: "Personal"
 order: 200

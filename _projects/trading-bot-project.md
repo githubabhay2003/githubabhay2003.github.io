@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: project
 title: "Binance Mock Trading Bot"
 category: "Personal"
 order: 230

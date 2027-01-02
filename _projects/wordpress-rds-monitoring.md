@@ -1,6 +1,6 @@
 ---
 
-layout: default
+layout: project
 
 title: "Fully Automated AWS WordPress Monitoring Stack"
 
