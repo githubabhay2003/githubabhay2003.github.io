@@ -12,7 +12,7 @@ tech-stack: "Terraform, AWS, Prometheus, Grafana"
 
 github-link: "https://github.com/githubabhay2003/wordpress-rds-monitoring"
 
-summary: "A complete Infrastructure as Code solution that deploys a secure WordPress application along with a fully integrated monitoring stack (Prometheus \& Grafana) on AWS."
+summary: "A complete Infrastructure as Code solution that deploys a secure WordPress application along with a fully integrated monitoring stack (Prometheus & Grafana) on AWS."
 
 ---
 
